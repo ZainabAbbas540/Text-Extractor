@@ -63,7 +63,8 @@ TextExtract enables users to:
 | **Other Tools** | dotenv, Google Translate API, CORS |
 
 ---
-
+## 🌐 **Preview Frontend**: https://ocr-text-extractor.netlify.app/
+---
 ## 💡 What I Learned
 
 - Building a full-stack OCR + Translation pipeline  
